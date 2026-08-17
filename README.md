@@ -8,21 +8,24 @@ The hero is wrapped in a WebGL displacement effect that shears the page into off
 
 ---
 
-## Attribution
+## Attribution and scope
 
-This is a **study recreation**, not original design work.
-
-The design is by **[Daksh (@dakshpixelup)](https://x.com/dakshpixelup)** for **Henry Labs**, spotted via
+**The layout is a study.** The composition and section structure are modelled on a landing page designed by
+**[Daksh (@dakshpixelup)](https://x.com/dakshpixelup)**, found via
 [Collect UI](https://collectui.com/designs/landing-page-ui-design-inspiration/86c8f951-b532-4b35-9b8e-da3e844ee479).
-The layout, copy, brand name and wordmark belong to their respective owners and are reproduced here for
-learning purposes only.
+Credit for the design thinking belongs there.
 
-The original walkthrough is a video, and its imagery is rendered 3D/AI artwork. None of those assets were used —
-every visual here was rebuilt from scratch in CSS and SVG, which is the point of the exercise.
+**Everything else here is original.** The brand, name, wordmark, headlines and body copy were written for this
+repository. No assets from the source were used — that design's walkthrough is a video whose imagery is
+rendered 3D/AI artwork, and none of it appears here. Every visual was rebuilt from scratch in CSS and SVG,
+which is the whole point of the exercise.
+
+**Ridgeline is not a real company.** The product, the customer logos in the "trusted by" strip
+(Fernwood, Orbit, quilt, arc/os, Strata), the testimonial and its author, the store names in the product mocks,
+and every metric on the page are fictional placeholders written to demonstrate the layout. Nothing here
+describes a real product, customer, or endorsement.
 
 The displacement effect is a port of **Canvas UI — Displacement** (`@canvas-ui/displacement-react`).
-
-If you are the rights holder and would like this taken down, open an issue and I will remove it.
 
 ---
 
@@ -133,7 +136,7 @@ tweaking and diagnostics from the console.
 - **`scramble: 1` is loud on load** — cells are displaced by up to 80% of the viewport for about a second,
   layered on top of the hero's own entrance animation. Set `scramble: 0` to disable it.
 - **The fallback raster is a redraw, not a pixel capture.** CSS pseudo-elements can't be reproduced through the
-  CSSOM, so the small marks before "nekuda", "bt/ai" and "CLOUDFLARE" are absent from displaced tiles, as is
+  CSSOM, so the small marks before "quilt", "arc/os" and "STRATA" are absent from displaced tiles, as is
   `backdrop-filter` on the hero badge. Everything else is reproduced.
 
 ---
@@ -166,7 +169,7 @@ falls back gracefully but is not pixel-identical.
 
 ## License
 
-The code in this repository is MIT licensed — see [LICENSE](LICENSE).
+[MIT](LICENSE) — code, copy and artwork in this repository.
 
-**This does not extend to the design, copy, brand name or wordmark**, which belong to Henry Labs and the
-original designer. See [Attribution](#attribution).
+The underlying **layout and composition** are modelled on someone else's design, so that part is not mine to
+license. See [Attribution and scope](#attribution-and-scope).

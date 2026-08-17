@@ -24,10 +24,13 @@ SOFTWARE.
 
 NOTE ON SCOPE
 
-This MIT license covers the source code in this repository only.
+This MIT license covers the source code, copy and artwork authored in this
+repository.
 
-It does NOT grant any rights to the underlying visual design, layout, marketing
-copy, brand name, or wordmark reproduced here. Those belong to Henry Labs and to
-the original designer, Daksh (@dakshpixelup). This repository is a study
-recreation published for educational purposes. See the Attribution section of
-README.md.
+It does NOT extend to the underlying page layout and composition, which are
+modelled on a design by Daksh (@dakshpixelup) and are not the author's to
+license. See the "Attribution and scope" section of README.md.
+
+"Ridgeline" is a fictional product created to demonstrate the layout. The
+customer logos, testimonial, store names and metrics on the page are invented
+placeholders and describe no real product, customer, or endorsement.

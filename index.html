@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Henry Labs — Kill Redirects. Own Your Checkout.</title>
+<meta name="description" content="Ridgeline puts a real checkout inside your own product — keep the transaction, the data and the margin.">
+<title>Ridgeline — Skip the Redirect. Keep the Customer.</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,300;6..72,400;6..72,500&family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600&display=swap" rel="stylesheet">
@@ -284,17 +285,17 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
 }
 .logos{display:flex;align-items:center;gap:clamp(20px,4.4vw,62px);opacity:.62;flex:1}
 .logos > *{flex:0 0 auto;color:#e9e6e2;display:flex;align-items:center;gap:5px;white-space:nowrap}
-.lg-price{font-family:var(--serif);font-style:italic;font-size:21px;letter-spacing:-.01em}
-.lg-visa{font-family:var(--sans);font-weight:600;font-size:20px;font-style:italic;letter-spacing:-.02em}
-.lg-nek{font-size:17px;font-weight:400;letter-spacing:-.02em}
-.lg-nek::before{content:"";width:15px;height:9px;border-radius:9px;background:currentColor}
-.lg-bt{font-size:17px;letter-spacing:-.01em}
-.lg-bt::before{
+.lg-script{font-family:var(--serif);font-style:italic;font-size:21px;letter-spacing:-.01em}
+.lg-bold{font-family:var(--sans);font-weight:600;font-size:20px;font-style:italic;letter-spacing:-.02em}
+.lg-pill{font-size:17px;font-weight:400;letter-spacing:-.02em}
+.lg-pill::before{content:"";width:15px;height:9px;border-radius:9px;background:currentColor}
+.lg-square{font-size:17px;letter-spacing:-.01em}
+.lg-square::before{
   content:"";width:15px;height:15px;border:1.6px solid currentColor;border-radius:4px;
   box-shadow:inset 0 0 0 3px transparent,inset 0 0 0 4.5px currentColor;
 }
-.lg-cf{font-size:12px;font-weight:600;letter-spacing:.09em}
-.lg-cf::before{
+.lg-cloud{font-size:12px;font-weight:600;letter-spacing:.09em}
+.lg-cloud::before{
   content:"";width:22px;height:11px;background:currentColor;
   border-radius:11px 11px 3px 3px;
 }
@@ -1081,10 +1082,10 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
       <stop offset="100%" stop-color="#d7e08a"/>
     </linearGradient>
     <clipPath id="markClip" clipPathUnits="objectBoundingBox">
-      <path d="M.5 0 L.586 .298 L.79 .158 L1 .972 L.714 .670 L.714 .991 L.295 .991 L.295 .670 L0 .972 L.205 .158 L.414 .298 Z"/>
+      <path d="M0 .991 L.219 .447 L.352 .651 L.562 .158 L.714 .447 L.848 .288 L1 .991 Z"/>
     </clipPath>
     <symbol id="mark" viewBox="0 0 210 215">
-      <path d="M105 0 L123 64 L166 34 L210 209 L150 144 L150 213 L62 213 L62 144 L0 209 L43 34 L87 64 Z"/>
+      <path d="M0 213 L46 96 L74 140 L118 34 L150 96 L178 62 L210 213 Z"/>
     </symbol>
   </defs>
 </svg>
@@ -1099,16 +1100,16 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
     </g>
   </svg>
   <div class="mark-wrap">
-    <svg viewBox="0 0 210 215" aria-label="Henry Labs">
+    <svg viewBox="0 0 210 215" aria-label="Ridgeline">
       <defs>
         <clipPath id="lclip">
-          <path d="M105 0 L123 64 L166 34 L210 209 L150 144 L150 213 L62 213 L62 144 L0 209 L43 34 L87 64 Z"/>
+          <path d="M0 213 L46 96 L74 140 L118 34 L150 96 L178 62 L210 213 Z"/>
         </clipPath>
       </defs>
       <g clip-path="url(#lclip)">
         <rect id="loadFill" x="0" y="215" width="210" height="215" fill="url(#loadGrad)"/>
       </g>
-      <path d="M105 0 L123 64 L166 34 L210 209 L150 144 L150 213 L62 213 L62 144 L0 209 L43 34 L87 64 Z"
+      <path d="M0 213 L46 96 L74 140 L118 34 L150 96 L178 62 L210 213 Z"
             fill="none" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
     </svg>
     <div id="loadPct">0%</div>
@@ -1126,7 +1127,7 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
     </nav>
     <a class="brand" href="#top">
       <svg viewBox="0 0 210 215" fill="currentColor" aria-hidden="true"><use href="#mark"/></svg>
-      <span>Henry Labs</span>
+      <span>Ridgeline</span>
     </a>
     <div class="nav-cta">
       <a class="btn btn-ghost" href="#"><span>Demo</span><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9 L9 3 M4.4 3 H9 V7.6"/></svg></i></a>
@@ -1184,12 +1185,12 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
   <div class="hero-inner">
     <div class="wrap hero-grid">
       <div>
-        <div class="badge fadeup"><b>NEW</b><span>Boost Conversions with Henry</span></div>
-        <h1><span class="ln"><i>Kill Redirects.</i></span><span class="ln"><i>Own Your Checkout.</i></span></h1>
+        <div class="badge fadeup"><b>NEW</b><span>Boost conversions with Ridgeline</span></div>
+        <h1><span class="ln"><i>Skip the Redirect.</i></span><span class="ln"><i>Keep the Customer.</i></span></h1>
       </div>
       <div class="hero-right">
         <a class="btn btn-light fadeup d2" href="#"><span>Get Started</span><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9 L9 3 M4.4 3 H9 V7.6"/></svg></i></a>
-        <p class="fadeup d3">Bring checkout to your platform. Own the transaction, the data, and the commission with one SDK. Live in an hour.</p>
+        <p class="fadeup d3">Put a real checkout inside your own product. Keep the transaction, the data and the margin — one SDK, live the same afternoon.</p>
       </div>
     </div>
   </div>
@@ -1198,11 +1199,11 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
     <div class="wrap">
       <span class="lbl" data-scramble>TRUSTED BY</span>
       <div class="logos">
-        <span class="lg-price">♥Price.com</span>
-        <span class="lg-visa">VISA</span>
-        <span class="lg-nek">nekuda</span>
-        <span class="lg-bt">bt/ai</span>
-        <span class="lg-cf">CLOUDFLARE</span>
+        <span class="lg-script">♥Fernwood</span>
+        <span class="lg-bold">ORBIT</span>
+        <span class="lg-pill">quilt</span>
+        <span class="lg-square">arc/os</span>
+        <span class="lg-cloud">STRATA</span>
         <span class="lg-orb"></span>
       </div>
     </div>
@@ -1218,13 +1219,13 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
     <div class="mani-inner">
       <svg class="mani-mark" viewBox="0 0 210 215" fill="url(#markGrad)" aria-hidden="true">
         <use href="#mark"/>
-        <path d="M105 0 L123 64 L166 34 L210 209 L150 144 L150 213 L62 213 L62 144 L0 209 L43 34 L87 64 Z"
+        <path d="M0 213 L46 96 L74 140 L118 34 L150 96 L178 62 L210 213 Z"
               fill="none" stroke="rgba(210,235,255,.85)" stroke-width="1.2"/>
       </svg>
       <div class="mani-lines" id="maniLines">
-        <p class="on">We're building the operating system for Agentic Commerce.</p>
-        <p>Embedded checkout is just the beginning.</p>
-        <p>Every platform deserves to own its transaction.</p>
+        <p class="on">We're building the transaction layer for agentic commerce.</p>
+        <p>Checkout is only the first primitive.</p>
+        <p>Every product deserves to own its transaction.</p>
       </div>
     </div>
   </div>
@@ -1235,7 +1236,7 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow" data-scramble>How it works</span>
-      <h2 class="display">Embedded Checkout for any platform</h2>
+      <h2 class="display">A checkout that lives inside your product</h2>
     </div>
 
     <div class="how-body">
@@ -1252,8 +1253,8 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
         <article class="panel on">
           <div class="panel-copy">
             <div class="panel-num">[ 01 ]</div>
-            <h3>Product Data from any URL</h3>
-            <p>Give us a URL. Get shoppable product data. Extract real-time pricing, inventory, and product details from any merchant.</p>
+            <h3>Product data from any link</h3>
+            <p>Hand us a link. Get back structured, buyable product data — live pricing, variants, stock and imagery from any storefront.</p>
             <a class="btn btn-dark" href="#" style="align-self:flex-start"><span>Get Started</span><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9 L9 3 M4.4 3 H9 V7.6"/></svg></i></a>
             <div class="panel-stat"><b>1B+</b><span>SKUs</span></div>
           </div>
@@ -1270,8 +1271,8 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
         <article class="panel">
           <div class="panel-copy">
             <div class="panel-num">[ 02 ]</div>
-            <h3>Universal Cart</h3>
-            <p>Purchase products from multiple merchants in one cart.</p>
+            <h3>One cart, many stores</h3>
+            <p>Let someone fill a single cart from a dozen storefronts and pay once.</p>
             <a class="btn btn-dark" href="#" style="align-self:flex-start"><span>Get Started</span><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9 L9 3 M4.4 3 H9 V7.6"/></svg></i></a>
             <div class="panel-stat"><b>15%+</b><span>Average order value lift</span></div>
           </div>
@@ -1280,13 +1281,13 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
               <div class="bloom"></div>
               <div class="beam"></div>
               <div class="prodcard" style="left:56%;top:14%;width:26%;aspect-ratio:1/.72;animation-delay:-1s">
-                <span class="tag">ebay</span><span class="thumb">🕶️</span>
+                <span class="tag">bazaar</span><span class="thumb">🕶️</span>
               </div>
               <div class="prodcard" style="left:10%;top:52%;width:26%;aspect-ratio:1/.72;animation-delay:-3s">
-                <span class="tag">NIKE</span><span class="thumb">👟</span>
+                <span class="tag">STRIDE</span><span class="thumb">👟</span>
               </div>
               <div class="prodcard" style="left:56%;top:60%;width:26%;aspect-ratio:1/.86;animation-delay:-2s">
-                <span class="tag">ZARA</span><span class="thumb">🧥</span>
+                <span class="tag">ATLAS</span><span class="thumb">🧥</span>
               </div>
               <div class="prodcard" style="left:34%;top:36%;width:20%;aspect-ratio:1/.72;background:rgba(30,16,12,.5);animation-delay:-4s">
                 <span class="thumb">🛒</span>
@@ -1299,8 +1300,8 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
         <article class="panel">
           <div class="panel-copy">
             <div class="panel-num">[ 03 ]</div>
-            <h3>Embedded Checkout</h3>
-            <p>Users buy without ever leaving your platform.</p>
+            <h3>Checkout in place</h3>
+            <p>The purchase finishes where it started — no handoff, no new tab, no lost session.</p>
             <a class="btn btn-dark" href="#" style="align-self:flex-start"><span>Get Started</span><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9 L9 3 M4.4 3 H9 V7.6"/></svg></i></a>
             <div class="panel-stat"><b>50%+</b><span>Conversion boost</span></div>
           </div>
@@ -1308,11 +1309,11 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
             <div class="art-3">
               <div class="bloom"></div>
               <div class="win a">
-                <div class="bar">https://www.apple.com/shop/airpods-max</div>
+                <div class="bar">https://northlight.store/audio/halo-max</div>
                 <div class="body"><span class="glyph">!</span><span class="cap">CHECKOUT ABANDONED</span></div>
               </div>
               <div class="win b">
-                <div class="bar">https://marketplace.com/products/apple-airmax</div>
+                <div class="bar">https://yourapp.com/checkout/halo-max</div>
                 <div class="body"><span class="glyph">✓</span><span class="cap">ORDER CONFIRMED</span></div>
               </div>
             </div>
@@ -1329,14 +1330,14 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
   <div class="wrap-mid">
     <div class="sec-head center rv">
       <span class="eyebrow" data-scramble>Customer story</span>
-      <h2 class="display">Trusted by platforms building<br>agentic commerce</h2>
+      <h2 class="display">Built into products people<br>buy from every day</h2>
     </div>
     <blockquote class="quote rv s1">
       <span class="tick tl"></span><span class="tick br"></span>
-      <p>“Aesthetic AI turns creator content into shoppable storefronts. Henry let us ship that vision in days. They power our embedded checkout, cart, affiliate infra, and shopping insights — and unlocked two new revenue streams in affiliate commissions and transaction fees. With Henry handling monetization, we stay focused on the AI and creator experience. They’ve quietly become one of our most strategic partners.”</p>
+      <p>“Lumen turns creator video into storefronts you can actually buy from. Ridgeline gave us checkout, cart and payouts in a week — work we had budgeted a quarter for. It opened two revenue lines we did not have before, and it let the team stay on the product instead of on payments plumbing.”</p>
       <div class="quote-foot">
         <div class="qlogo">
-          <b>æsthetic</b>
+          <b>lumen</b>
           <div class="soc">
             <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="8" r="6.4"/><ellipse cx="8" cy="8" rx="2.8" ry="6.4"/><path d="M1.8 8h12.4"/></svg>
             <i></i>
@@ -1344,7 +1345,7 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
           </div>
         </div>
         <div class="qperson">
-          <div><b>LJ Northington</b><span>Founder, Aesthetic AI</span></div>
+          <div><b>Mira Kessler</b><span>Founder, Lumen</span></div>
           <div class="avatar"></div>
         </div>
       </div>
@@ -1358,21 +1359,21 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
   <div class="wrap-mid">
     <div class="sec-head center rv">
       <span class="eyebrow" data-scramble>Features</span>
-      <h2 class="display">Everything you need to build,<br>monetize, and optimize.</h2>
+      <h2 class="display">Everything you need to launch it,<br>earn from it, and measure it.</h2>
     </div>
 
     <div class="bento">
       <!-- affiliate -->
       <article class="card tall rv">
-        <h3>Affiliate Link Compatible</h3>
-        <p>Keep earning through your existing affiliate links, or use ours.</p>
+        <h3>Works with the links you already run</h3>
+        <p>Keep earning through the affiliate links you already have, or switch to ours.</p>
         <div class="viz">
           <div class="aff">
             <div class="aff-glow"></div>
             <div class="aff-split"></div>
             <div class="aff-left">
               <div class="aff-card"><span class="em" id="affEmoji">📷</span><span>ORDER CONFIRMED</span></div>
-              <div class="aff-meta">merchant.com/products/<br><span id="affSlug">nikon-x100</span>?ref=<b>abc123</b></div>
+              <div class="aff-meta">merchant.com/products/<br><span id="affSlug">aperture-x100</span>?ref=<b>abc123</b></div>
             </div>
             <div class="aff-amt"><b id="affAmt">$12.23</b><span>AFFILIATE COMMISSION</span></div>
           </div>
@@ -1382,8 +1383,8 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
       <!-- fees -->
       <article class="card flip rv s1">
         <div>
-          <h3>Transaction Fees</h3>
-          <p>Get a percentage of every transaction flowing through your platform.</p>
+          <h3>Take a cut of every order</h3>
+          <p>Set your own percentage on every order that moves through your product.</p>
         </div>
         <div class="viz">
           <div class="fees">
@@ -1400,15 +1401,15 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
       <!-- MOR -->
       <article class="card flip rv s2">
         <div>
-          <h3>No Merchant of Record Burden</h3>
-          <p>You handle the sale. The merchant handles the rest.</p>
+          <h3>You are not the merchant of record</h3>
+          <p>You own the sale. The store still owns fulfilment, returns and tax.</p>
         </div>
         <div class="viz">
           <div class="mor">
             <div class="bg"></div>
             <div class="mor-card">
               <div class="em">🎧</div>
-              <div class="buy"><svg viewBox="0 0 210 215" fill="currentColor"><use href="#mark"/></svg> BUY WITH HENRY</div>
+              <div class="buy"><svg viewBox="0 0 210 215" fill="currentColor"><use href="#mark"/></svg> BUY WITH RIDGELINE</div>
             </div>
             <div class="mor-beam"></div>
             <div class="mor-panel">
@@ -1429,12 +1430,12 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
   <div class="wrap-mid">
     <div class="sec-head center rv">
       <span class="eyebrow" data-scramble>Analytics</span>
-      <h2 class="display">First-party shopping intelligence</h2>
+      <h2 class="display">First-party purchase data</h2>
     </div>
 
     <div class="dash rv s1">
       <aside class="dash-side">
-        <div class="dash-brand"><svg viewBox="0 0 210 215" fill="currentColor"><use href="#mark"/></svg> Henry Labs</div>
+        <div class="dash-brand"><svg viewBox="0 0 210 215" fill="currentColor"><use href="#mark"/></svg> Ridgeline</div>
         <div class="dash-select">
           <svg viewBox="0 0 16 16" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="5.4" r="2.6"/><path d="M2.8 14c0-3 2.3-4.6 5.2-4.6S13.2 11 13.2 14"/></svg>
           Sandbox-1 <span class="sp">⌃⌄</span>
@@ -1493,18 +1494,18 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
     <div class="an-cols">
       <div class="an-col rv">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M1.6 8.4h3.2l1.4 3 2.8-6.4 1.6 3.4h3.8"/><rect x="1.4" y="3" width="13.2" height="10" rx="1.4"/></svg>
-        <h3>See What Your Users Buy</h3>
-        <p>Know exactly which products, merchants, and users are driving growth.</p>
+        <h3>See what people actually buy</h3>
+        <p>Which products, which stores, which customers are carrying your growth.</p>
       </div>
       <div class="an-col rv s1">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="8" cy="8" r="5.4"/><path d="M8 1.2v2M8 12.8v2M1.2 8h2M12.8 8h2"/></svg>
-        <h3>Track Every Dollar You Earn</h3>
-        <p>View conversions, AOV, and other key metrics. Set your own transaction fees and affiliate commissions.</p>
+        <h3>Follow every dollar</h3>
+        <p>Conversion, order value, fees and commissions — plus the controls to change them.</p>
       </div>
       <div class="an-col rv s2">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><path d="M1.6 2.6h12.8L9.6 8.4v5l-3.2 1.6V8.4z"/></svg>
-        <h3>Understand Your Funnel</h3>
-        <p>Full visibility into your checkout funnel — from discovery to cart to purchase.</p>
+        <h3>Watch the whole funnel</h3>
+        <p>From first browse to cart to paid, with nothing going dark in between.</p>
       </div>
     </div>
   </div>
@@ -1517,7 +1518,7 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
       <div>
         <div class="sec-head rv" style="margin-bottom:0">
           <span class="eyebrow" data-scramble>Use cases</span>
-          <h2 class="display">Built for a new era of shopping</h2>
+          <h2 class="display">Built for how people buy now</h2>
         </div>
         <div class="acc rv s1" id="ucAcc">
           <div class="acc-item on">
@@ -1526,27 +1527,27 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
               For Affiliate Publishers <span class="pm">−</span>
             </button>
             <div class="acc-panel">
-              <p>Your business model depends on affiliate links, but redirects kill conversions and checkout APIs break affiliate tracking. The Henry SDK brings checkout to your platform while being compatible with your existing affiliate links.</p>
+              <p>Your revenue rides on affiliate links, but every redirect costs conversions and most checkout APIs break the tracking outright. The Ridgeline SDK keeps the purchase on your site and your existing links intact.</p>
             </div>
             <span class="tick br"></span>
           </div>
           <div class="acc-item">
             <button class="acc-head" type="button">
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><circle cx="6.4" cy="6.4" r="4.4"/><path d="M9.8 9.8 14 14"/></svg>
-              For Product Discovery Platforms <span class="pm">+</span>
+              For discovery and search <span class="pm">+</span>
             </button>
             <div class="acc-panel">
-              <p>Users want to shop on your platform, but traditional affiliate links send them away. The Henry SDK lets users buy entire outfits with one cart, all on your platform.</p>
+              <p>People want to buy where they found the thing, but affiliate links send them elsewhere. The Ridgeline SDK lets them buy the whole set in one cart without leaving.</p>
             </div>
             <span class="tick br"></span>
           </div>
           <div class="acc-item">
             <button class="acc-head" type="button">
               <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="3.4" width="12" height="9.2" rx="1.4"/><path d="M5.4 7 7 8.8 5.4 10.6M8.8 10.6h2.2"/></svg>
-              For AI Builders <span class="pm">+</span>
+              For agent builders <span class="pm">+</span>
             </button>
             <div class="acc-panel">
-              <p>Your agent can recommend the perfect product, but it can't complete the purchase. The Henry SDK gives your agent a checkout primitive — one call from intent to a confirmed order, with the commission flowing back to you.</p>
+              <p>Your agent can pick the right product but cannot actually buy it. The Ridgeline SDK gives it a checkout primitive — one call from intent to confirmed order, with the commission flowing back to you.</p>
             </div>
             <span class="tick br"></span>
           </div>
@@ -1590,21 +1591,21 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
         <span class="eyebrow" data-scramble>FAQ</span>
         <h2 class="display">Questions?<br>We’re here to help</h2>
         <svg class="faq-ghost" viewBox="0 0 210 215" fill="none" stroke="#fff" stroke-width="1.4" aria-hidden="true">
-          <path d="M105 0 L123 64 L166 34 L210 209 L150 144 L150 213 L62 213 L62 144 L0 209 L43 34 L87 64 Z"/>
+          <path d="M0 213 L46 96 L74 140 L118 34 L150 96 L178 62 L210 213 Z"/>
         </svg>
       </div>
       <div class="faq-list rv s1" id="faqList">
         <div class="faq-item">
           <button class="faq-q" type="button">How quickly can we integrate?<span class="pm">+</span></button>
-          <div class="faq-a"><p>Most teams are live in under an hour. Drop in the SDK, point it at a product URL, and you have a working embedded checkout — no merchant onboarding, no payment infrastructure to build.</p></div>
+          <div class="faq-a"><p>Most teams are live in under an hour. Drop in the SDK, point it at a product link, and you have a working checkout — no merchant onboarding, no payment infrastructure to build.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">How do you keep payment data safe and compliant?<span class="pm">+</span></button>
           <div class="faq-a"><p>Card data never touches your servers. Payments run through PCI DSS Level 1 infrastructure with tokenized credentials, and we handle SCA, 3DS, and regional compliance on your behalf.</p></div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" type="button">Is Henry compatible with our existing affiliate links?<span class="pm">+</span></button>
-          <div class="faq-a"><p>Yes. Henry preserves your affiliate parameters end to end, so you keep earning through the networks you already use. If you'd rather not manage them, you can switch to our affiliate infrastructure instead.</p></div>
+          <button class="faq-q" type="button">Is Ridgeline compatible with our existing affiliate links?<span class="pm">+</span></button>
+          <div class="faq-a"><p>Yes. Ridgeline preserves your affiliate parameters end to end, so you keep earning through the networks you already use. If you would rather not manage them, you can switch to ours instead.</p></div>
         </div>
         <div class="faq-item">
           <button class="faq-q" type="button">Do you provide product data?<span class="pm">+</span></button>
@@ -1615,8 +1616,8 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
           <div class="faq-a"><p>The merchant stays the merchant of record. They own fulfillment, returns, tax and liability — you own the sale, the customer relationship, and the data.</p></div>
         </div>
         <div class="faq-item">
-          <button class="faq-q" type="button">How are you different from Stripe Link or Shop Pay?<span class="pm">+</span></button>
-          <div class="faq-a"><p>Those accelerate checkout on the merchant's site. Henry moves checkout onto yours — across any merchant, in one cart, with the commission and the first-party data staying with your platform.</p></div>
+          <button class="faq-q" type="button">How is this different from a hosted checkout link?<span class="pm">+</span></button>
+          <div class="faq-a"><p>A hosted link speeds up checkout on the store's own site. Ridgeline moves the checkout into yours — across many stores, in one cart, with the margin and the first-party data staying with you.</p></div>
         </div>
       </div>
     </div>
@@ -1631,14 +1632,14 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
     <div class="fin-core"></div>
     <div class="fin-hills"><div class="h1s"></div><div class="h2s"></div></div>
     <svg class="fin-wire" viewBox="0 0 210 215" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.2" aria-hidden="true">
-      <path d="M105 0 L123 64 L166 34 L210 209 L150 144 L150 213 L62 213 L62 144 L0 209 L43 34 L87 64 Z"/>
+      <path d="M0 213 L46 96 L74 140 L118 34 L150 96 L178 62 L210 213 Z"/>
     </svg>
     <div class="fin-vig"></div>
   </div>
 
   <div class="fin-inner">
     <div class="wrap">
-      <h2 class="display rv">Ready to own your checkout?</h2>
+      <h2 class="display rv">Ready to keep the customer?</h2>
       <a class="btn btn-light rv s1" href="#"><span>Get Started</span><i><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9 L9 3 M4.4 3 H9 V7.6"/></svg></i></a>
     </div>
   </div>
@@ -1648,7 +1649,7 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
       <div class="foot-top">
         <div class="foot-brand">
           <svg viewBox="0 0 210 215" fill="currentColor" aria-hidden="true"><use href="#mark"/></svg>
-          <span>Henry Labs</span>
+          <span>Ridgeline</span>
         </div>
         <div class="foot-soc">
           <a href="#" aria-label="X"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M12.2 1.4h2.3l-5 5.7 5.9 7.5h-4.6L7.2 9.9l-4.1 4.7H.8l5.4-6.1L.5 1.4h4.7l3.3 4.3zM11.4 13.3h1.3L4.7 2.6H3.3z"/></svg></a>
@@ -1656,7 +1657,7 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
         </div>
       </div>
       <div class="foot-bot">
-        <span>© 2026 Henry Social, Inc. dba Henry Labs.</span>
+        <span>© 2026 Ridgeline Labs, Inc.</span>
         <nav>
           <a href="#">Trust Center</a><a href="#">Careers</a><a href="#">Contact</a>
           <a href="#">Privacy Policy</a><a href="#">Terms of Service</a>
@@ -1864,9 +1865,9 @@ h1,h2,h3{margin:0;font-weight:400;letter-spacing:-.018em}
 
   /* ---------- AFFILIATE CARD CYCLE ---------- */
   var affSets = [
-    {e:"📷", slug:"nikon-x100",   amt:"$12.23"},
-    {e:"🎧", slug:"sony-wh1000",  amt:"$26.78"},
-    {e:"👟", slug:"nike-pegasus", amt:"$8.40"}
+    {e:"📷", slug:"aperture-x100", amt:"$12.23"},
+    {e:"🎧", slug:"halo-wh1",      amt:"$26.78"},
+    {e:"👟", slug:"stride-runner", amt:"$8.40"}
   ], affI = 0;
   var affEmoji = document.getElementById("affEmoji"),
       affSlug  = document.getElementById("affSlug"),
