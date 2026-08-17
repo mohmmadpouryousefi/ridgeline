@@ -1,0 +1,29 @@
+{
+  "name": "ridgeline",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A dark, cinematic product landing page in a single self-contained HTML file, with a WebGL displacement effect on the hero.",
+  "keywords": [
+    "landing-page",
+    "single-file",
+    "css-art",
+    "webgl",
+    "shader",
+    "displacement",
+    "no-build"
+  ],
+  "homepage": "https://github.com/mohmmadpouryousefi/ridgeline#readme",
+  "bugs": {
+    "url": "https://github.com/mohmmadpouryousefi/ridgeline/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mohmmadpouryousefi/ridgeline.git"
+  },
+  "license": "MIT",
+  "author": "Mohammad Pouryousefi <mohmmadpouryousefi@gmail.com>",
+  "scripts": {
+    "start": "npx --yes serve . --listen 3000",
+    "dev": "npm start"
+  }
+}
